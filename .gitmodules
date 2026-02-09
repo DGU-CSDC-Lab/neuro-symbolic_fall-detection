@@ -1,0 +1,3 @@
+[submodule "modules/Models/Depth-Anything-V2"]
+	path = modules/Models/Depth-Anything-V2
+	url = https://github.com/LiheYoung/Depth-Anything
